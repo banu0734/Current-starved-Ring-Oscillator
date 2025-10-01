@@ -3,6 +3,8 @@
 This repository presents the **design, simulation, and analysis** of a **Current Starved Ring Oscillator (CSRO)** — a power-efficient alternative to the conventional ring oscillator.  
 By introducing current-limiting transistors in each inverter stage, this design achieves **significant power savings** while maintaining oscillatory behavior across various process corners.
 
+<img width="350" height="120" alt="image" src="https://github.com/user-attachments/assets/1b03382c-e63b-48dc-a752-eba052a4fa57" />
+
 ---
 
 ## 🧠 Table of Contents
@@ -54,16 +56,14 @@ This reduces \( t_p \), hence adjusting **frequency** and **power consumption** 
 - Built using an odd number (3, 5, 7, …) of CMOS inverters
 - One inverter can be replaced with a **NAND gate** for enable/disable functionality
 - Power drawn depends on switching activity and load capacitance
+  <img width="956" height="442" alt="Screenshot 2025-10-01 195034" src="https://github.com/user-attachments/assets/ca60a101-ba89-454a-bec4-ef7e5e93265e" />
 
 ### 🔹 Current Starved Ring Oscillator
 - Each inverter is “starved” by a **PMOS and NMOS transistor**
 - The current through these transistors is controlled by a **bias voltage**
 - Provides precise frequency control and lower power consumption
 
-**Block Diagram:**
-
-
----
+  <img width="912" height="406" alt="Screenshot 2025-10-01 195132" src="https://github.com/user-attachments/assets/7028298c-aa99-4049-8749-65f07951b490" />
 
 ## ⚡ Working Principle
 
@@ -73,6 +73,7 @@ This reduces \( t_p \), hence adjusting **frequency** and **power consumption** 
 4. This **reduces switching speed** and **lowers power**.
 5. The biasing current directly affects the **frequency** of oscillation.
 
+
 ---
 
 ## 📈 Simulation & Results
@@ -80,14 +81,22 @@ This reduces \( t_p \), hence adjusting **frequency** and **power consumption** 
 Simulation was performed using **Cadence Virtuoso** with **Spectre Simulator** under different process corners.
 
 ### 🧩 Output Waveform – Normal Ring Oscillator
-- Continuous oscillations
-- High amplitude and power consumption
-- Faster frequency response
+<img width="959" height="454" alt="123" src="https://github.com/user-attachments/assets/ed4c9a03-87e0-4a38-a42e-e23e1711fce3" />
+
+- Continuous oscillations. 
+- High amplitude and power consumption. 
+- Faster frequency response.
 
 ### 🧩 Output Waveform – Current Starved Ring Oscillator
-- Stable oscillation
-- Controlled amplitude and frequency
-- Significantly reduced power usage
+<img width="917" height="437" alt="Screenshot 2025-10-01 195256" src="https://github.com/user-attachments/assets/65c14f08-702f-4c08-8d08-bb407fd80655" />
+
+---
+
+<img width="929" height="424" alt="Screenshot 2025-10-01 195322" src="https://github.com/user-attachments/assets/1b1de955-b403-4a93-b26e-9d2c79422081" />
+
+- Stable oscillation.
+- Controlled amplitude and frequency.
+- Significantly reduced power usage.
 
 ---
 
